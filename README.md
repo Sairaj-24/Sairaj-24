@@ -8,7 +8,7 @@ I build AI agents and RAG systems, and I fix real bugs in the open-source tools 
 - Ever Gauzy: billing rates keep cents instead of truncating to integers ([#10203](https://github.com/ever-co/gauzy/pull/10203)), plus 3 UI fixes
 
 **Building**
-- agentic-ai-30-days: agent loops, tool use, multi-agent orchestration
+- [agentic-ai-30-days](https://github.com/Sairaj-24/agentic-ai-30-days): agent loops, tool use, multi-agent orchestration
 - [feedsheru](https://github.com/Sairaj-24/feedsheru): surplus food for street dogs
 
 **Stack:** Python · TypeScript · FastAPI · LLM APIs · MCP
